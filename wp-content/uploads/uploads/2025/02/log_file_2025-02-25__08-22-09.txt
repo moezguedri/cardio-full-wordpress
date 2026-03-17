@@ -1,0 +1,58 @@
+
+---Downloaded files---
+The import files for: Home Three were successfully downloaded!
+Initial max execution time = 360
+Files info:
+Site URL = https://selarl-cardio.chawech-assia.com
+Data file = /home/u676573132/domains/chawech-assia.com/public_html/selarl-cardio/wp-content/themes/doctio//inc/demo-content/content.xml
+Widget file = /home/u676573132/domains/chawech-assia.com/public_html/selarl-cardio/wp-content/themes/doctio//inc/demo-content/widgets.wie
+Customizer file = /home/u676573132/domains/chawech-assia.com/public_html/selarl-cardio/wp-content/themes/doctio//inc/demo-content/customizer.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Sidebar : 
+
+Bloc - No Title - Imported
+Bloc - No Title - Imported
+ThemeDraft : Recent Posts - Recent Posts - Imported
+ThemeDraft : Contact Form Widget - Appointment - Imported
+Bloc - No Title - Imported
+ThemeDraft : Download Button - No Title - Imported
+ThemeDraft : Gallery Widget  - Photo Gallery - Imported
+
+Service Sidebar : 
+
+ThemeDraft : Navigation Menu - Medical Care - Imported
+ThemeDraft : Contact Form Widget - Appointment - Imported
+ThemeDraft : Download Button - No Title - Imported
+ThemeDraft : Gallery Widget  - Photo Gallery - Imported
+
+Footer Widget : 
+
+ThemeDraft : About Company Widget  - About Us - Imported
+ThemeDraft : Navigation Menu - Quick Links - Imported
+ThemeDraft : Recent Posts - Recent Posts - Imported
+ThemeDraft : Contact Info Widget  - Contact Us - Imported
+
+Shop Sidebar : 
+
+Bloc - No Title - Imported
+Filter Products by Price - Filter by price - Imported
+Bloc - No Title - Imported
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+
